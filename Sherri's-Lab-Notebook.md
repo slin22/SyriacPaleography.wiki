@@ -6,5 +6,6 @@
 
 # 6/6
 * Managed to be able to search through the database and return a series of at most 10 manuscript thumbnails on the same page
+* Set the CSS to make webpage look nicer
 * Still need to figure out why some keywords can't be searched
 * Need to start working on filtering the date ranges
