@@ -9,3 +9,8 @@
 * Set the CSS to make webpage look nicer
 * Still need to figure out why some keywords can't be searched
 * Need to start working on filtering the date ranges
+
+# 6/12
+* Need to be able to only display one page of each manuscript
+* Need to be able to click on a manuscript thumbnail and display all the manuscript pages of that manuscript
+* Need to be able to filter dates
