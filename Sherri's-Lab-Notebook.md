@@ -22,6 +22,6 @@
 * Need to be able to filter dates
 * Need to be able to add captions under thumbnails
 * Need to work on a drop down for search
-
+* Problem: LIMIT 10
 
 
