@@ -14,3 +14,13 @@
 * Need to be able to only display one page of each manuscript
 * Need to be able to click on a manuscript thumbnail and display all the manuscript pages of that manuscript
 * Need to be able to filter dates
+
+# 6/20
+* Can display only one page of each manuscript
+* Can click on one manuscript thumbnail and display all the manuscript pages of that manuscript
+* Can display manuscript number and page number on manuscripts
+* Need to be able to filter dates
+* Need to be able to add captions under thumbnails
+
+
+
