@@ -21,6 +21,7 @@
 * Can display manuscript number and page number on manuscripts
 * Need to be able to filter dates
 * Need to be able to add captions under thumbnails
+* Need to work on a drop down for search
 
 
 
