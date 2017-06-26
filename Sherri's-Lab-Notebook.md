@@ -24,4 +24,8 @@
 * Need to work on a drop down for search
 * Problem: LIMIT 10
 
-
+# 6/26
+* Can do a drop down search
+* Need to add captions under thumbnails
+* Need to filter dates
+* Problem: LIMIT 10
