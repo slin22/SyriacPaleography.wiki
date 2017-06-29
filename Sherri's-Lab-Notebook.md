@@ -34,3 +34,4 @@
 * Add captions under thumbnails
 * Change swipebox background to translucent
 * Have a next page button for loading manuscripts
+* Multiple search
