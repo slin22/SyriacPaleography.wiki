@@ -29,3 +29,8 @@
 * Need to add captions under thumbnails
 * Need to filter dates
 * Problem: LIMIT 10
+
+# 6/29
+* Add captions under thumbnails
+* Change swipebox background to translucent
+* Have a next page button for loading manuscripts
